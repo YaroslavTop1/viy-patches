@@ -1,0 +1,41 @@
+name: 🐞 Повідомити про помилку
+description: Щось працює не так, як описано.
+title: "bug: "
+labels: ["Bug report"]
+body:
+  - type: textarea
+    attributes:
+      label: Що сталося
+      description: Опишіть кроки, після яких виникає помилка. Приховайте на знімках особисті дані.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Версія Viy Patches
+      description: Її видно в Morphe Manager біля джерела патчів.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Версія Telegram
+      placeholder: "13.4.6"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Телефон і версія Android
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Журнал
+      description: Якщо патчі не застосувалися, додайте журнал з Morphe Manager. Якщо застосунок закривається, — вивід `logcat | grep -E "AndroidRuntime|Viy"`.
+      render: shell
+  - type: checkboxes
+    attributes:
+      label: Перед надсиланням
+      options:
+        - label: Такого повідомлення ще немає серед [наявних](https://github.com/YaroslavTop1/viy-patches/issues?q=is%3Aissue).
+          required: true
+        - label: В офіційному Telegram цієї помилки немає.
+          required: true

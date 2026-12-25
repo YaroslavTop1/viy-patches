@@ -1,0 +1,17 @@
+name: ⭐ Запропонувати функцію
+description: Чого вам бракує у Viy Patches.
+title: "feat: "
+labels: ["Feature request"]
+body:
+  - type: textarea
+    attributes:
+      label: Що додати або змінити
+      description: Опишіть, як це має працювати і для чого потрібно.
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Перед надсиланням
+      options:
+        - label: Такої пропозиції ще немає серед [наявних](https://github.com/YaroslavTop1/viy-patches/issues?q=is%3Aissue).
+          required: true

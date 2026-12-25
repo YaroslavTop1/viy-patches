@@ -1,0 +1,9 @@
+# Однакові кінці рядків у Windows та в GitHub Actions
+* text=auto eol=lf
+
+# Скрипти Windows
+*.bat           text eol=crlf
+
+# Двійкові файли
+*.jar           binary
+*.png           binary
