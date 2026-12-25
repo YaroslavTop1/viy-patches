@@ -84,7 +84,11 @@ Telegram, вносить у нього зміни й збирає застосу
 ## Список патчів
 
 <!-- PATCHES_START -->
-Список з'явиться тут автоматично після першого випуску.
+> **[v1.0.0-dev.1](https://github.com/YaroslavTop1/viy-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**12 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Telegram**](PATCHES.md#telegram-orgtelegrammessengerweb) | 12 | `13.4.6` | [`org.telegram.messenger.web`](https://play.google.com/store/apps/details?id=org.telegram.messenger.web) |
 <!-- PATCHES_END -->
 
 ## Для розробників
